@@ -20,6 +20,12 @@ return {
                     keys = {
                         -- send to quick fix list for ctrl-q
                         ['<c-q>'] = { 'qflist', mode = { 'i', 'n' } },
+                        ['<c-o>'] = { { 'pick_win', 'jump' }, mode = { 'n', 'i' } },
+                    },
+                },
+                list = {
+                    keys = {
+                        ['<c-o>'] = { { 'pick_win', 'jump' }, mode = { 'n', 'x' } },
                     },
                 },
             },
